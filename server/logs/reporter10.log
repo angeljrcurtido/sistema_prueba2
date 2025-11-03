@@ -1,0 +1,200 @@
+2025-07-28T00:35:04.386Z - info: Using extension pdf-utils@4.3.0
+2025-07-28T00:35:04.860Z - info: Using extension pdf-utils@4.3.0
+2025-07-28T00:35:04.894Z - info: Using extension pdf-utils@4.3.0
+2025-07-28T00:35:04.914Z - info: Using extension pdf-utils@4.3.0
+2025-07-28T00:35:04.935Z - info: Using extension pdf-utils@4.3.0
+2025-07-28T00:35:04.389Z - info: Using extension reports@4.1.4
+2025-07-28T00:35:04.394Z - info: Using extension tags@4.0.1
+2025-07-28T00:35:04.397Z - info: Using extension text@4.0.2
+2025-07-28T00:35:04.398Z - info: Using extension version-control@4.1.1
+2025-07-28T00:35:04.419Z - info: Using extension assets@4.2.2
+2025-07-28T00:35:04.861Z - info: Using extension reports@4.1.4
+2025-07-28T00:35:04.895Z - info: Using extension reports@4.1.4
+2025-07-28T00:35:04.915Z - info: Using extension reports@4.1.4
+2025-07-28T00:35:04.431Z - info: Using extension authorization@4.1.0
+2025-07-28T00:35:04.862Z - info: Using extension tags@4.0.1
+2025-07-28T00:35:04.895Z - info: Using extension tags@4.0.1
+2025-07-28T00:35:04.916Z - info: Using extension tags@4.0.1
+2025-07-28T00:35:04.436Z - debug: Extension authorization@4.1.0 was disabled
+2025-07-28T00:35:04.863Z - info: Using extension text@4.0.2
+2025-07-28T00:35:04.896Z - info: Using extension text@4.0.2
+2025-07-28T00:35:04.916Z - info: Using extension text@4.0.2
+2025-07-28T00:35:04.437Z - info: Using extension browser-client@4.1.0
+2025-07-28T00:35:04.863Z - info: Using extension version-control@4.1.1
+2025-07-28T00:35:04.896Z - info: Using extension version-control@4.1.1
+2025-07-28T00:35:04.916Z - info: Using extension version-control@4.1.1
+2025-07-28T00:35:04.439Z - info: Using extension chrome-pdf@4.2.0
+2025-07-28T00:35:04.864Z - info: Using extension assets@4.2.2
+2025-07-28T00:35:04.896Z - info: Using extension assets@4.2.2
+2025-07-28T00:35:04.917Z - info: Using extension assets@4.2.2
+2025-07-28T00:35:04.443Z - debug: Chrome strategy is chrome-pool, numberOfWorkers: 1
+2025-07-28T00:35:04.865Z - info: Using extension authorization@4.1.0
+2025-07-28T00:35:04.897Z - info: Using extension authorization@4.1.0
+2025-07-28T00:35:04.917Z - info: Using extension authorization@4.1.0
+2025-07-28T00:35:04.443Z - debug: Chrome custom launch options are protocolTimeout=60000
+2025-07-28T00:35:04.866Z - debug: Extension authorization@4.1.0 was disabled
+2025-07-28T00:35:04.897Z - debug: Extension authorization@4.1.0 was disabled
+2025-07-28T00:35:04.918Z - debug: Extension authorization@4.1.0 was disabled
+2025-07-28T00:35:04.866Z - info: Using extension browser-client@4.1.0
+2025-07-28T00:35:04.444Z - info: Using extension docx@4.8.0
+2025-07-28T00:35:04.897Z - info: Using extension browser-client@4.1.0
+2025-07-28T00:35:04.918Z - info: Using extension browser-client@4.1.0
+2025-07-28T00:35:04.867Z - info: Using extension chrome-pdf@4.2.0
+2025-07-28T00:35:04.898Z - info: Using extension chrome-pdf@4.2.0
+2025-07-28T00:35:04.447Z - info: Using extension html-to-xlsx@4.2.1
+2025-07-28T00:35:04.919Z - info: Using extension chrome-pdf@4.2.0
+2025-07-28T00:35:04.869Z - debug: Chrome strategy is chrome-pool, numberOfWorkers: 1
+2025-07-28T00:35:04.898Z - debug: Chrome strategy is chrome-pool, numberOfWorkers: 1
+2025-07-28T00:35:04.919Z - debug: Chrome strategy is chrome-pool, numberOfWorkers: 1
+2025-07-28T00:35:04.693Z - info: html-to-xlsx detected chrome as available html engine
+2025-07-28T00:35:04.870Z - debug: Chrome custom launch options are protocolTimeout=60000
+2025-07-28T00:35:04.899Z - debug: Chrome custom launch options are protocolTimeout=60000
+2025-07-28T00:35:04.920Z - debug: Chrome custom launch options are protocolTimeout=60000
+2025-07-28T00:35:04.870Z - info: Using extension docx@4.8.0
+2025-07-28T00:35:04.693Z - info: Using extension pptx@4.4.1
+2025-07-28T00:35:04.899Z - info: Using extension docx@4.8.0
+2025-07-28T00:35:04.871Z - info: Using extension html-to-xlsx@4.2.1
+2025-07-28T00:35:04.920Z - info: Using extension docx@4.8.0
+2025-07-28T00:35:04.696Z - info: Using extension scheduling@4.1.0
+2025-07-28T00:35:04.920Z - info: Using extension html-to-xlsx@4.2.1
+2025-07-28T00:35:04.721Z - info: Using extension scripts@4.2.0
+2025-07-28T00:35:04.921Z - info: html-to-xlsx detected chrome as available html engine
+2025-07-28T00:35:04.900Z - info: Using extension html-to-xlsx@4.2.1
+2025-07-28T00:35:04.722Z - info: Using extension static-pdf@4.1.0
+2025-07-28T00:35:04.921Z - info: Using extension pptx@4.4.1
+2025-07-28T00:35:04.900Z - info: html-to-xlsx detected chrome as available html engine
+2025-07-28T00:35:04.722Z - info: Using extension studio@4.3.1
+2025-07-28T00:35:04.922Z - info: Using extension scheduling@4.1.0
+2025-07-28T00:35:04.900Z - info: Using extension pptx@4.4.1
+2025-07-28T00:35:04.923Z - info: Using extension scripts@4.2.0
+2025-07-28T00:35:04.901Z - info: Using extension scheduling@4.1.0
+2025-07-28T00:35:04.923Z - info: Using extension static-pdf@4.1.0
+2025-07-28T00:35:04.901Z - info: Using extension scripts@4.2.0
+2025-07-28T00:35:04.923Z - info: Using extension studio@4.3.1
+2025-07-28T00:35:04.902Z - info: Using extension static-pdf@4.1.0
+2025-07-28T00:35:04.929Z - info: Using extension xlsx@4.4.1
+2025-07-28T00:35:04.902Z - info: Using extension studio@4.3.1
+2025-07-28T00:35:04.929Z - info: Using extension public-templates@4.0.0
+2025-07-28T00:35:04.910Z - info: Using extension xlsx@4.4.1
+2025-07-28T00:35:04.929Z - debug: Extension public-templates@4.0.0 was disabled
+2025-07-28T00:35:04.910Z - info: Using extension public-templates@4.0.0
+2025-07-28T00:35:04.929Z - info: Using extension sample-template@4.0.1
+2025-07-28T00:35:04.910Z - debug: Extension public-templates@4.0.0 was disabled
+2025-07-28T00:35:04.930Z - info: Using extension studio-theme-dark@4.0.0
+2025-07-28T00:35:04.910Z - info: Using extension sample-template@4.0.1
+2025-07-28T00:35:04.930Z - info: Code sandboxing is disabled, users can potentially penetrate the local system if you allow code from external users to be part of your reports
+2025-07-28T00:35:04.911Z - info: Using extension studio-theme-dark@4.0.0
+2025-07-28T00:35:04.930Z - warn: options.allowLocalFilesAccess is deprecated, use options.trustUserCode instead
+2025-07-28T00:35:04.911Z - info: Code sandboxing is disabled, users can potentially penetrate the local system if you allow code from external users to be part of your reports
+2025-07-28T00:35:04.930Z - info: Using general timeout for rendering (reportTimeout: 60000)
+2025-07-28T00:35:04.911Z - warn: options.allowLocalFilesAccess is deprecated, use options.trustUserCode instead
+2025-07-28T00:35:04.930Z - info: Using memory provider for template store. The saved templates will be lost after restart
+2025-07-28T00:35:04.911Z - info: Using general timeout for rendering (reportTimeout: 60000)
+2025-07-28T00:35:04.933Z - debug: studio default theme is: light
+2025-07-28T00:35:04.911Z - info: Using memory provider for template store. The saved templates will be lost after restart
+2025-07-28T00:35:04.956Z - info: Verifying license key free
+2025-07-28T00:35:04.913Z - debug: studio default theme is: light
+2025-07-28T00:35:04.989Z - info: Using free license
+2025-07-28T00:35:04.956Z - info: Verifying license key free
+2025-07-28T00:35:05.186Z - info: Migrating templates chrome settings (waitForNetworkIddle -> waitForNetworkIdle)
+2025-07-28T00:35:04.980Z - info: Using free license
+2025-07-28T00:35:05.188Z - info: Migration successful
+2025-07-28T00:35:05.091Z - info: Migrating templates chrome settings (waitForNetworkIddle -> waitForNetworkIdle)
+2025-07-28T00:35:05.188Z - debug: Creating samples is disabled
+2025-07-28T00:35:05.097Z - info: Migration successful
+2025-07-28T00:35:05.197Z - info: Initializing worker threads
+2025-07-28T00:35:05.103Z - debug: Creating samples is disabled
+2025-07-28T00:35:05.198Z - debug: Extensions in workers: base, child-templates, components, data, handlebars, jsrender, localization, npm, pdf-utils, reports, text, version-control, assets, browser-client, chrome-pdf, docx, html-to-xlsx, pptx, scripts, static-pdf, studio, xlsx
+2025-07-28T00:35:05.115Z - info: Initializing worker threads
+2025-07-28T00:35:05.117Z - debug: Extensions in workers: base, child-templates, components, data, handlebars, jsrender, localization, npm, pdf-utils, reports, text, version-control, assets, browser-client, chrome-pdf, docx, html-to-xlsx, pptx, scripts, static-pdf, studio, xlsx
+2025-07-28T00:35:04.935Z - info: Using extension reports@4.1.4
+2025-07-28T00:35:04.936Z - info: Using extension tags@4.0.1
+2025-07-28T00:35:04.937Z - info: Using extension text@4.0.2
+2025-07-28T00:35:04.937Z - info: Using extension version-control@4.1.1
+2025-07-28T00:35:04.938Z - info: Using extension assets@4.2.2
+2025-07-28T00:35:04.938Z - info: Using extension authorization@4.1.0
+2025-07-28T00:35:04.939Z - debug: Extension authorization@4.1.0 was disabled
+2025-07-28T00:35:04.939Z - info: Using extension browser-client@4.1.0
+2025-07-28T00:35:04.940Z - info: Using extension chrome-pdf@4.2.0
+2025-07-28T00:35:04.940Z - debug: Chrome strategy is chrome-pool, numberOfWorkers: 1
+2025-07-28T00:35:04.941Z - debug: Chrome custom launch options are protocolTimeout=60000
+2025-07-28T00:35:04.941Z - info: Using extension docx@4.8.0
+2025-07-28T00:35:04.942Z - info: Using extension html-to-xlsx@4.2.1
+2025-07-28T00:35:04.943Z - info: html-to-xlsx detected chrome as available html engine
+2025-07-28T00:35:04.943Z - info: Using extension pptx@4.4.1
+2025-07-28T00:35:04.944Z - info: Using extension scheduling@4.1.0
+2025-07-28T00:35:04.945Z - info: Using extension scripts@4.2.0
+2025-07-28T00:35:04.945Z - info: Using extension static-pdf@4.1.0
+2025-07-28T00:35:04.945Z - info: Using extension studio@4.3.1
+2025-07-28T00:35:04.950Z - info: Using extension xlsx@4.4.1
+2025-07-28T00:35:04.950Z - info: Using extension public-templates@4.0.0
+2025-07-28T00:35:04.950Z - debug: Extension public-templates@4.0.0 was disabled
+2025-07-28T00:35:04.950Z - info: Using extension sample-template@4.0.1
+2025-07-28T00:35:04.951Z - info: Using extension studio-theme-dark@4.0.0
+2025-07-28T00:35:04.951Z - info: Code sandboxing is disabled, users can potentially penetrate the local system if you allow code from external users to be part of your reports
+2025-07-28T00:35:04.951Z - warn: options.allowLocalFilesAccess is deprecated, use options.trustUserCode instead
+2025-07-28T00:35:04.951Z - info: Using general timeout for rendering (reportTimeout: 60000)
+2025-07-28T00:35:04.951Z - info: Using memory provider for template store. The saved templates will be lost after restart
+2025-07-28T00:35:04.954Z - debug: studio default theme is: light
+2025-07-28T00:35:04.957Z - info: Verifying license key free
+2025-07-28T00:35:05.017Z - info: Using free license
+2025-07-28T00:35:05.285Z - info: Migrating templates chrome settings (waitForNetworkIddle -> waitForNetworkIdle)
+2025-07-28T00:35:05.287Z - info: Migration successful
+2025-07-28T00:35:05.288Z - debug: Creating samples is disabled
+2025-07-28T00:35:05.297Z - info: Initializing worker threads
+2025-07-28T00:35:05.298Z - debug: Extensions in workers: base, child-templates, components, data, handlebars, jsrender, localization, npm, pdf-utils, reports, text, version-control, assets, browser-client, chrome-pdf, docx, html-to-xlsx, pptx, scripts, static-pdf, studio, xlsx
+2025-07-28T00:35:04.872Z - info: html-to-xlsx detected chrome as available html engine
+2025-07-28T00:35:04.872Z - info: Using extension pptx@4.4.1
+2025-07-28T00:35:04.873Z - info: Using extension scheduling@4.1.0
+2025-07-28T00:35:04.875Z - info: Using extension scripts@4.2.0
+2025-07-28T00:35:04.875Z - info: Using extension static-pdf@4.1.0
+2025-07-28T00:35:04.875Z - info: Using extension studio@4.3.1
+2025-07-28T00:35:04.888Z - info: Using extension xlsx@4.4.1
+2025-07-28T00:35:04.889Z - info: Using extension public-templates@4.0.0
+2025-07-28T00:35:04.889Z - debug: Extension public-templates@4.0.0 was disabled
+2025-07-28T00:35:04.889Z - info: Using extension sample-template@4.0.1
+2025-07-28T00:35:04.890Z - info: Using extension studio-theme-dark@4.0.0
+2025-07-28T00:35:04.890Z - info: Code sandboxing is disabled, users can potentially penetrate the local system if you allow code from external users to be part of your reports
+2025-07-28T00:35:04.890Z - warn: options.allowLocalFilesAccess is deprecated, use options.trustUserCode instead
+2025-07-28T00:35:04.891Z - info: Using general timeout for rendering (reportTimeout: 60000)
+2025-07-28T00:35:04.891Z - info: Using memory provider for template store. The saved templates will be lost after restart
+2025-07-28T00:35:04.893Z - debug: studio default theme is: light
+2025-07-28T00:35:04.956Z - info: Verifying license key free
+2025-07-28T00:35:04.972Z - info: Using free license
+2025-07-28T00:35:05.028Z - info: Migrating templates chrome settings (waitForNetworkIddle -> waitForNetworkIdle)
+2025-07-28T00:35:05.031Z - info: Migration successful
+2025-07-28T00:35:05.032Z - debug: Creating samples is disabled
+2025-07-28T00:35:05.033Z - info: Initializing worker threads
+2025-07-28T00:35:05.034Z - debug: Extensions in workers: base, child-templates, components, data, handlebars, jsrender, localization, npm, pdf-utils, reports, text, version-control, assets, browser-client, chrome-pdf, docx, html-to-xlsx, pptx, scripts, static-pdf, studio, xlsx
+2025-07-28T00:35:04.836Z - info: Using extension xlsx@4.4.1
+2025-07-28T00:35:04.838Z - info: Using extension public-templates@4.0.0
+2025-07-28T00:35:04.839Z - debug: Extension public-templates@4.0.0 was disabled
+2025-07-28T00:35:04.839Z - info: Using extension sample-template@4.0.1
+2025-07-28T00:35:04.841Z - info: Using extension studio-theme-dark@4.0.0
+2025-07-28T00:35:04.843Z - info: Code sandboxing is disabled, users can potentially penetrate the local system if you allow code from external users to be part of your reports
+2025-07-28T00:35:04.843Z - warn: options.allowLocalFilesAccess is deprecated, use options.trustUserCode instead
+2025-07-28T00:35:04.843Z - info: Using general timeout for rendering (reportTimeout: 60000)
+2025-07-28T00:35:04.843Z - info: Using memory provider for template store. The saved templates will be lost after restart
+2025-07-28T00:35:04.855Z - debug: studio default theme is: light
+2025-07-28T00:35:04.955Z - info: Verifying license key free
+2025-07-28T00:35:04.958Z - info: Using free license
+2025-07-28T00:35:04.999Z - info: Migrating templates chrome settings (waitForNetworkIddle -> waitForNetworkIdle)
+2025-07-28T00:35:04.999Z - info: Migration successful
+2025-07-28T00:35:05.000Z - debug: Creating samples is disabled
+2025-07-28T00:35:05.001Z - info: Initializing worker threads
+2025-07-28T00:35:05.001Z - debug: Extensions in workers: base, child-templates, components, data, handlebars, jsrender, localization, npm, pdf-utils, reports, text, version-control, assets, browser-client, chrome-pdf, docx, html-to-xlsx, pptx, scripts, static-pdf, studio, xlsx
+2025-07-28T00:35:05.595Z - info: 2 worker threads initialized in 618ms
+2025-07-28T00:35:05.596Z - info: Starting temp files cleanup with 180000ms threshold
+2025-07-28T00:35:05.598Z - info: reporter initialized
+2025-07-28T00:35:05.609Z - info: 2 worker threads initialized in 625ms
+2025-07-28T00:35:05.610Z - info: Starting temp files cleanup with 180000ms threshold
+2025-07-28T00:35:05.611Z - info: reporter initialized
+2025-07-28T00:35:05.613Z - info: 2 worker threads initialized in 647ms
+2025-07-28T00:35:05.613Z - info: Starting temp files cleanup with 180000ms threshold
+2025-07-28T00:35:05.614Z - info: reporter initialized
+2025-07-28T00:35:05.647Z - info: 2 worker threads initialized in 654ms
+2025-07-28T00:35:05.648Z - info: Starting temp files cleanup with 180000ms threshold
+2025-07-28T00:35:05.648Z - info: reporter initialized
+2025-07-28T00:35:05.649Z - info: 2 worker threads initialized in 628ms
+2025-07-28T00:35:05.649Z - info: Starting temp files cleanup with 180000ms threshold
+2025-07-28T00:35:05.650Z - info: reporter initialized

@@ -1,0 +1,243 @@
+2025-06-20T03:31:17.038Z - error: Failed to start auto cleanup: Error: ENOENT: no such file or directory, unlink 'C:\Users\angel\AppData\Local\Temp\jsreport\autocleanup\49982d67-3f01-4867-b6b6-14d44c88498d-chrome-pdf.html'
+2025-06-29T20:08:25.976Z - error: Error when processing render request 1
+(because) could not find Chrome (ver. 136.0.7103.49). This can occur if either
+ 1. you did not perform an installation before running the script (e.g. `npx puppeteer browsers install chrome`) or
+ 2. your cache path is incorrectly configured (which is: C:\Users\Angel Curtido\.cache\puppeteer).
+For (2), check out our guide on configuring puppeteer at https://pptr.dev/guides/configuration.
+Error: Could not find Chrome (ver. 136.0.7103.49). This can occur if either
+ 1. you did not perform an installation before running the script (e.g. `npx puppeteer browsers install chrome`) or
+ 2. your cache path is incorrectly configured (which is: C:\Users\Angel Curtido\.cache\puppeteer).
+For (2), check out our guide on configuring puppeteer at https://pptr.dev/guides/configuration.
+    at ChromeLauncher.resolveExecutablePath (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserLauncher.js:308:27)
+    at ChromeLauncher.computeLaunchArguments (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\ChromeLauncher.js:93:24)
+    at async ChromeLauncher.launch (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserLauncher.js:84:28)
+    at async createBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:115:26)
+    at async allocateBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:130:5)
+    at async getBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:33:30)
+    at async module.exports (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\conversion.js:11:19)
+    at async execute (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:30:22)
+    at async C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\lazyRecipe.js:58:20
+    at async invokeRender (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-core\lib\worker\render\render.js:93:5) rootId=1oj2djvzy25xa2s, id=1oj2djvzy25xa2s
+2025-06-29T20:08:25.976Z - error: Rendering request 1 finished with error in 907 ms rootId=1oj2djvzy25xa2s, id=1oj2djvzy25xa2s
+2025-06-29T23:47:52.600Z - error: Error when processing render request 1
+(because) could not find Chrome (ver. 136.0.7103.49). This can occur if either
+ 1. you did not perform an installation before running the script (e.g. `npx puppeteer browsers install chrome`) or
+ 2. your cache path is incorrectly configured (which is: C:\Users\Angel Curtido\.cache\puppeteer).
+For (2), check out our guide on configuring puppeteer at https://pptr.dev/guides/configuration.
+Error: Could not find Chrome (ver. 136.0.7103.49). This can occur if either
+ 1. you did not perform an installation before running the script (e.g. `npx puppeteer browsers install chrome`) or
+ 2. your cache path is incorrectly configured (which is: C:\Users\Angel Curtido\.cache\puppeteer).
+For (2), check out our guide on configuring puppeteer at https://pptr.dev/guides/configuration.
+    at ChromeLauncher.resolveExecutablePath (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserLauncher.js:308:27)
+    at ChromeLauncher.computeLaunchArguments (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\ChromeLauncher.js:93:24)
+    at async ChromeLauncher.launch (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserLauncher.js:84:28)
+    at async createBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:115:26)
+    at async allocateBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:130:5)
+    at async getBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:33:30)
+    at async module.exports (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\conversion.js:11:19)
+    at async execute (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:30:22)
+    at async C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\lazyRecipe.js:58:20
+    at async invokeRender (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-core\lib\worker\render\render.js:93:5) rootId=sgwxlrl1epjgivs, id=sgwxlrl1epjgivs
+2025-06-29T23:47:52.600Z - error: Rendering request 1 finished with error in 767 ms rootId=sgwxlrl1epjgivs, id=sgwxlrl1epjgivs
+2025-07-08T12:39:31.558Z - error: Error when processing render request 1
+(because) could not find Chrome (ver. 136.0.7103.49). This can occur if either
+ 1. you did not perform an installation before running the script (e.g. `npx puppeteer browsers install chrome`) or
+ 2. your cache path is incorrectly configured (which is: C:\Users\Angel Curtido\.cache\puppeteer).
+For (2), check out our guide on configuring puppeteer at https://pptr.dev/guides/configuration.
+Error: Could not find Chrome (ver. 136.0.7103.49). This can occur if either
+ 1. you did not perform an installation before running the script (e.g. `npx puppeteer browsers install chrome`) or
+ 2. your cache path is incorrectly configured (which is: C:\Users\Angel Curtido\.cache\puppeteer).
+For (2), check out our guide on configuring puppeteer at https://pptr.dev/guides/configuration.
+    at ChromeLauncher.resolveExecutablePath (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserLauncher.js:308:27)
+    at ChromeLauncher.computeLaunchArguments (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\ChromeLauncher.js:93:24)
+    at async ChromeLauncher.launch (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserLauncher.js:84:28)
+    at async createBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:115:26)
+    at async allocateBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:130:5)
+    at async getBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:33:30)
+    at async module.exports (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\conversion.js:11:19)
+    at async execute (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:30:22)
+    at async C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\lazyRecipe.js:58:20
+    at async invokeRender (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-core\lib\worker\render\render.js:93:5) rootId=f7i65oczg109714, id=f7i65oczg109714
+2025-07-08T12:39:31.558Z - error: Rendering request 1 finished with error in 1332 ms rootId=f7i65oczg109714, id=f7i65oczg109714
+2025-07-09T00:00:35.079Z - error: Error when processing render request 1
+(because) could not find Chrome (ver. 136.0.7103.49). This can occur if either
+ 1. you did not perform an installation before running the script (e.g. `npx puppeteer browsers install chrome`) or
+ 2. your cache path is incorrectly configured (which is: C:\Users\Angel Curtido\.cache\puppeteer).
+For (2), check out our guide on configuring puppeteer at https://pptr.dev/guides/configuration.
+Error: Could not find Chrome (ver. 136.0.7103.49). This can occur if either
+ 1. you did not perform an installation before running the script (e.g. `npx puppeteer browsers install chrome`) or
+ 2. your cache path is incorrectly configured (which is: C:\Users\Angel Curtido\.cache\puppeteer).
+For (2), check out our guide on configuring puppeteer at https://pptr.dev/guides/configuration.
+    at ChromeLauncher.resolveExecutablePath (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserLauncher.js:308:27)
+    at ChromeLauncher.computeLaunchArguments (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\ChromeLauncher.js:93:24)
+    at async ChromeLauncher.launch (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserLauncher.js:84:28)
+    at async createBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:115:26)
+    at async allocateBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:130:5)
+    at async getBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:33:30)
+    at async module.exports (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\conversion.js:11:19)
+    at async execute (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:30:22)
+    at async C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\lazyRecipe.js:58:20
+    at async invokeRender (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-core\lib\worker\render\render.js:93:5) rootId=dh6ncbk98i7bx8n, id=dh6ncbk98i7bx8n
+2025-07-09T00:00:35.079Z - error: Rendering request 1 finished with error in 1276 ms rootId=dh6ncbk98i7bx8n, id=dh6ncbk98i7bx8n
+2025-07-09T00:01:34.615Z - error: Error when processing render request 2
+(because) could not find Chrome (ver. 136.0.7103.49). This can occur if either
+ 1. you did not perform an installation before running the script (e.g. `npx puppeteer browsers install chrome`) or
+ 2. your cache path is incorrectly configured (which is: C:\Users\Angel Curtido\.cache\puppeteer).
+For (2), check out our guide on configuring puppeteer at https://pptr.dev/guides/configuration.
+Error: Could not find Chrome (ver. 136.0.7103.49). This can occur if either
+ 1. you did not perform an installation before running the script (e.g. `npx puppeteer browsers install chrome`) or
+ 2. your cache path is incorrectly configured (which is: C:\Users\Angel Curtido\.cache\puppeteer).
+For (2), check out our guide on configuring puppeteer at https://pptr.dev/guides/configuration.
+    at ChromeLauncher.resolveExecutablePath (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserLauncher.js:308:27)
+    at ChromeLauncher.computeLaunchArguments (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\ChromeLauncher.js:93:24)
+    at async ChromeLauncher.launch (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserLauncher.js:84:28)
+    at async createBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:115:26)
+    at async allocateBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:130:5)
+    at async getBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:33:30)
+    at async module.exports (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\conversion.js:11:19)
+    at async execute (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:30:22)
+    at async C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\lazyRecipe.js:58:20
+    at async invokeRender (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-core\lib\worker\render\render.js:93:5) rootId=ytdz2p8e1gk5pkw, id=ytdz2p8e1gk5pkw
+2025-07-09T00:01:34.615Z - error: Rendering request 2 finished with error in 1221 ms rootId=ytdz2p8e1gk5pkw, id=ytdz2p8e1gk5pkw
+2025-07-09T03:00:04.271Z - error: Error when processing render request 1
+(because) could not find Chrome (ver. 136.0.7103.49). This can occur if either
+ 1. you did not perform an installation before running the script (e.g. `npx puppeteer browsers install chrome`) or
+ 2. your cache path is incorrectly configured (which is: C:\Users\Angel Curtido\.cache\puppeteer).
+For (2), check out our guide on configuring puppeteer at https://pptr.dev/guides/configuration.
+Error: Could not find Chrome (ver. 136.0.7103.49). This can occur if either
+ 1. you did not perform an installation before running the script (e.g. `npx puppeteer browsers install chrome`) or
+ 2. your cache path is incorrectly configured (which is: C:\Users\Angel Curtido\.cache\puppeteer).
+For (2), check out our guide on configuring puppeteer at https://pptr.dev/guides/configuration.
+    at ChromeLauncher.resolveExecutablePath (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserLauncher.js:308:27)
+    at ChromeLauncher.computeLaunchArguments (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\ChromeLauncher.js:93:24)
+    at async ChromeLauncher.launch (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserLauncher.js:84:28)
+    at async createBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:115:26)
+    at async allocateBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:130:5)
+    at async getBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:33:30)
+    at async module.exports (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\conversion.js:11:19)
+    at async execute (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:30:22)
+    at async C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\lazyRecipe.js:58:20
+    at async invokeRender (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-core\lib\worker\render\render.js:93:5) rootId=zuouzretairmo4x, id=zuouzretairmo4x
+2025-07-09T03:00:04.271Z - error: Rendering request 1 finished with error in 3759 ms rootId=zuouzretairmo4x, id=zuouzretairmo4x
+2025-07-09T03:00:04.272Z - error: Error when processing render request 2
+(because) could not find Chrome (ver. 136.0.7103.49). This can occur if either
+ 1. you did not perform an installation before running the script (e.g. `npx puppeteer browsers install chrome`) or
+ 2. your cache path is incorrectly configured (which is: C:\Users\Angel Curtido\.cache\puppeteer).
+For (2), check out our guide on configuring puppeteer at https://pptr.dev/guides/configuration.
+Error: Could not find Chrome (ver. 136.0.7103.49). This can occur if either
+ 1. you did not perform an installation before running the script (e.g. `npx puppeteer browsers install chrome`) or
+ 2. your cache path is incorrectly configured (which is: C:\Users\Angel Curtido\.cache\puppeteer).
+For (2), check out our guide on configuring puppeteer at https://pptr.dev/guides/configuration.
+    at ChromeLauncher.resolveExecutablePath (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserLauncher.js:308:27)
+    at ChromeLauncher.computeLaunchArguments (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\ChromeLauncher.js:93:24)
+    at async ChromeLauncher.launch (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserLauncher.js:84:28)
+    at async createBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:115:26)
+    at async allocateBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:130:5)
+    at async getBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:33:30)
+    at async module.exports (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\conversion.js:11:19)
+    at async execute (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:30:22)
+    at async C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\lazyRecipe.js:58:20
+    at async invokeRender (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-core\lib\worker\render\render.js:93:5) rootId=ae5m5aw1bu7gatj, id=ae5m5aw1bu7gatj
+2025-07-09T03:00:04.272Z - error: Rendering request 2 finished with error in 3604 ms rootId=ae5m5aw1bu7gatj, id=ae5m5aw1bu7gatj
+2025-07-10T23:28:00.920Z - error: Error when processing render request 1
+(because) could not find Chrome (ver. 136.0.7103.49). This can occur if either
+ 1. you did not perform an installation before running the script (e.g. `npx puppeteer browsers install chrome`) or
+ 2. your cache path is incorrectly configured (which is: C:\Users\Angel Curtido\.cache\puppeteer).
+For (2), check out our guide on configuring puppeteer at https://pptr.dev/guides/configuration.
+Error: Could not find Chrome (ver. 136.0.7103.49). This can occur if either
+ 1. you did not perform an installation before running the script (e.g. `npx puppeteer browsers install chrome`) or
+ 2. your cache path is incorrectly configured (which is: C:\Users\Angel Curtido\.cache\puppeteer).
+For (2), check out our guide on configuring puppeteer at https://pptr.dev/guides/configuration.
+    at ChromeLauncher.resolveExecutablePath (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserLauncher.js:308:27)
+    at ChromeLauncher.computeLaunchArguments (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\ChromeLauncher.js:93:24)
+    at async ChromeLauncher.launch (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserLauncher.js:84:28)
+    at async createBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:115:26)
+    at async allocateBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:130:5)
+    at async getBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:33:30)
+    at async module.exports (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\conversion.js:11:19)
+    at async execute (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:30:22)
+    at async C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\lazyRecipe.js:58:20
+    at async invokeRender (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-core\lib\worker\render\render.js:93:5) rootId=mlkbj12g6y0ui3g, id=mlkbj12g6y0ui3g
+2025-07-10T23:28:00.920Z - error: Rendering request 1 finished with error in 857 ms rootId=mlkbj12g6y0ui3g, id=mlkbj12g6y0ui3g
+2025-07-10T23:46:54.809Z - error: Error when processing render request 1
+(because) could not find Chrome (ver. 136.0.7103.49). This can occur if either
+ 1. you did not perform an installation before running the script (e.g. `npx puppeteer browsers install chrome`) or
+ 2. your cache path is incorrectly configured (which is: C:\Users\Angel Curtido\.cache\puppeteer).
+For (2), check out our guide on configuring puppeteer at https://pptr.dev/guides/configuration.
+Error: Could not find Chrome (ver. 136.0.7103.49). This can occur if either
+ 1. you did not perform an installation before running the script (e.g. `npx puppeteer browsers install chrome`) or
+ 2. your cache path is incorrectly configured (which is: C:\Users\Angel Curtido\.cache\puppeteer).
+For (2), check out our guide on configuring puppeteer at https://pptr.dev/guides/configuration.
+    at ChromeLauncher.resolveExecutablePath (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserLauncher.js:308:27)
+    at ChromeLauncher.computeLaunchArguments (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\ChromeLauncher.js:93:24)
+    at async ChromeLauncher.launch (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserLauncher.js:84:28)
+    at async createBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:115:26)
+    at async allocateBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:130:5)
+    at async getBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:33:30)
+    at async module.exports (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\conversion.js:11:19)
+    at async execute (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:30:22)
+    at async C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\lazyRecipe.js:58:20
+    at async invokeRender (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-core\lib\worker\render\render.js:93:5) rootId=2kswyuoe61z93ge, id=2kswyuoe61z93ge
+2025-07-10T23:46:54.809Z - error: Rendering request 1 finished with error in 788 ms rootId=2kswyuoe61z93ge, id=2kswyuoe61z93ge
+2025-07-11T00:24:56.399Z - error: Error when processing render request 1
+(because) could not find Chrome (ver. 136.0.7103.49). This can occur if either
+ 1. you did not perform an installation before running the script (e.g. `npx puppeteer browsers install chrome`) or
+ 2. your cache path is incorrectly configured (which is: C:\Users\Angel Curtido\.cache\puppeteer).
+For (2), check out our guide on configuring puppeteer at https://pptr.dev/guides/configuration.
+Error: Could not find Chrome (ver. 136.0.7103.49). This can occur if either
+ 1. you did not perform an installation before running the script (e.g. `npx puppeteer browsers install chrome`) or
+ 2. your cache path is incorrectly configured (which is: C:\Users\Angel Curtido\.cache\puppeteer).
+For (2), check out our guide on configuring puppeteer at https://pptr.dev/guides/configuration.
+    at ChromeLauncher.resolveExecutablePath (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserLauncher.js:308:27)
+    at ChromeLauncher.computeLaunchArguments (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\ChromeLauncher.js:93:24)
+    at async ChromeLauncher.launch (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserLauncher.js:84:28)
+    at async createBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:115:26)
+    at async allocateBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:130:5)
+    at async getBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:33:30)
+    at async module.exports (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\conversion.js:11:19)
+    at async execute (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:30:22)
+    at async C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\lazyRecipe.js:58:20
+    at async invokeRender (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-core\lib\worker\render\render.js:93:5) rootId=0wtx3qjyecvwsrf, id=0wtx3qjyecvwsrf
+2025-07-11T00:24:56.399Z - error: Rendering request 1 finished with error in 854 ms rootId=0wtx3qjyecvwsrf, id=0wtx3qjyecvwsrf
+2025-07-11T00:25:06.780Z - error: Error when processing render request 2
+(because) could not find Chrome (ver. 136.0.7103.49). This can occur if either
+ 1. you did not perform an installation before running the script (e.g. `npx puppeteer browsers install chrome`) or
+ 2. your cache path is incorrectly configured (which is: C:\Users\Angel Curtido\.cache\puppeteer).
+For (2), check out our guide on configuring puppeteer at https://pptr.dev/guides/configuration.
+Error: Could not find Chrome (ver. 136.0.7103.49). This can occur if either
+ 1. you did not perform an installation before running the script (e.g. `npx puppeteer browsers install chrome`) or
+ 2. your cache path is incorrectly configured (which is: C:\Users\Angel Curtido\.cache\puppeteer).
+For (2), check out our guide on configuring puppeteer at https://pptr.dev/guides/configuration.
+    at ChromeLauncher.resolveExecutablePath (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserLauncher.js:308:27)
+    at ChromeLauncher.computeLaunchArguments (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\ChromeLauncher.js:93:24)
+    at async ChromeLauncher.launch (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserLauncher.js:84:28)
+    at async createBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:115:26)
+    at async allocateBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:130:5)
+    at async getBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:33:30)
+    at async module.exports (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\conversion.js:11:19)
+    at async execute (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:30:22)
+    at async C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\lazyRecipe.js:58:20
+    at async invokeRender (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-core\lib\worker\render\render.js:93:5) rootId=dsr7w2ws524wekx, id=dsr7w2ws524wekx
+2025-07-11T00:25:06.780Z - error: Rendering request 2 finished with error in 787 ms rootId=dsr7w2ws524wekx, id=dsr7w2ws524wekx
+2025-07-11T12:48:10.222Z - error: Error when processing render request 1
+(because) could not find Chrome (ver. 136.0.7103.49). This can occur if either
+ 1. you did not perform an installation before running the script (e.g. `npx puppeteer browsers install chrome`) or
+ 2. your cache path is incorrectly configured (which is: C:\Users\Angel Curtido\.cache\puppeteer).
+For (2), check out our guide on configuring puppeteer at https://pptr.dev/guides/configuration.
+Error: Could not find Chrome (ver. 136.0.7103.49). This can occur if either
+ 1. you did not perform an installation before running the script (e.g. `npx puppeteer browsers install chrome`) or
+ 2. your cache path is incorrectly configured (which is: C:\Users\Angel Curtido\.cache\puppeteer).
+For (2), check out our guide on configuring puppeteer at https://pptr.dev/guides/configuration.
+    at ChromeLauncher.resolveExecutablePath (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserLauncher.js:308:27)
+    at ChromeLauncher.computeLaunchArguments (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\ChromeLauncher.js:93:24)
+    at async ChromeLauncher.launch (C:\SIS_VENTAS_NEXT\server\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserLauncher.js:84:28)
+    at async createBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:115:26)
+    at async allocateBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:130:5)
+    at async getBrowser (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:33:30)
+    at async module.exports (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\conversion.js:11:19)
+    at async execute (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\chromePoolStrategy.js:30:22)
+    at async C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-chrome-pdf\lib\lazyRecipe.js:58:20
+    at async invokeRender (C:\SIS_VENTAS_NEXT\server\node_modules\@jsreport\jsreport-core\lib\worker\render\render.js:93:5) rootId=0acjteohd3idgvn, id=0acjteohd3idgvn
+2025-07-11T12:48:10.222Z - error: Rendering request 1 finished with error in 745 ms rootId=0acjteohd3idgvn, id=0acjteohd3idgvn
+2025-07-30T15:52:04.358Z - error: Failed to start auto cleanup: Error: ENOENT: no such file or directory, unlink 'C:\Users\ANGELC~1\AppData\Local\Temp\jsreport\autocleanup\response-shyrsrfmk9tsoxm.raw-content'
+2025-07-30T15:52:04.359Z - error: Failed to start auto cleanup: Error: ENOENT: no such file or directory, unlink 'C:\Users\ANGELC~1\AppData\Local\Temp\jsreport\autocleanup\response-shyrsrfmk9tsoxm.raw-content'
